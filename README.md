@@ -16,7 +16,8 @@
 
 ## What is MediaDL
 
-This is a media downloader, you can download almost website video or audio only!
+This is a media downloader, you can download almost website video or audio only! btw this tool is core is [yt-dlp](https://github.com/yt-dlp/yt-dlp) here is all [supported sites](https://github.com/yt-dlp/yt-dlp/blob/master/supportedsites.md).
+
 
 ## Screenshots
 
