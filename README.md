@@ -34,7 +34,7 @@ This is a media downloader, you can download almost website video or audio only!
 
 ## Download
 
-Template needs **windows 10+ & winget**.
+MediaDL needs **windows 10+ & winget**.
 
 1. Download `MediaDL-<version>.exe` from [Releases](https://github.com/weiwei-hacking/MediaDL/releases/latest).
 2. And run it
