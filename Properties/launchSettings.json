@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "MediaDL (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "MediaDL (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
